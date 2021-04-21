@@ -7,7 +7,7 @@ First of all, it is essential to save **all the files of the old version of the 
 Back up** your database** as well.
 
 ## 2 - Download
-Download the latest release package available here: none.
+Download the latest release package available here: https://github.com/Thomasfds/intersect-cms-unleashed/releases/tag/2.0.0
 
 ## 3 - Installation
 Delete all of the existing web files from the folder that contained the old version. Then download the new CMS files.
