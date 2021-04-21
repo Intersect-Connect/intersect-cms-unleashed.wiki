@@ -6,7 +6,7 @@ Dans un premier temps, il est primordial de **sauvegarder l'ensemble des fichier
 Sauvegarder votre **base de données** également.
 
 ## 2 - Téléchargement
-Télécharger le dernier package release disponible ici : none.
+Télécharger le dernier package release disponible ici : https://github.com/Thomasfds/intersect-cms-unleashed/releases/tag/2.0.0
 
 ## 3 - Installation
 Supprimer l'ensemble des fichiers web existant du dossier qui contenait l'ancienne version.
