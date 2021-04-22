@@ -37,3 +37,7 @@ Maintenant, tout est prêt essayez votre nouvelle version, si vous rencontrez de
 ## TIPS 1 : Vider le cache
 
 Rendez-vous dans le gestionnaire de fichier, dans le dossier contenant le CMS, aller dans le dossier var/cache et supprimer le dossier "prod".
+
+## TIPS 2 : Rôle Admin
+
+La façon pour accéder à l'administration à changer dorénavant il faut que dans la table cms_users, au champ "roles" vous modifier les **[]** en  **["ROLE_ADMIN"]**.
