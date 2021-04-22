@@ -31,6 +31,8 @@ A la ligne "MAILER_DNS", modifier en respectant le format suivant :
 
 Maintenant, on procède à la remise en ligne des ressources nécessaire à votre site tous va se passer dans le dossier "public/assets/" dans un premier l'ancien cms ayant la même configuration de fichier, uploadé les images et autres dans les mêmes dossiers (Exemple : public/assets/general/news pour vos images à la une de vos articles).
 
+Pensez également à écrire manuellement dans votre base de donnée le nom de chaque items de l'item shop, sinon, une erreur se produira.
+
 ## 4 - Essayez la nouvelle version
 Maintenant, tout est prêt essayez votre nouvelle version, si vous rencontrez des problèmes contactez moi via le forum de Intersect, Discord ou ouvrez une issues sur Github.
 
