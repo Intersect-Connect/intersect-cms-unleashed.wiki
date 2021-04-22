@@ -30,6 +30,8 @@ On the "MAILER_DNS" line, modify while respecting the following format: `smtp://
 
 Now, we are putting the resources necessary for your site back online, all will happen in the "public / assets /" folder in a first old cms having the same file configuration, uploaded the images and others in the same folders ( Example: public / assets / general / news for your images on the front page of your articles).
 
+Also remember to write in your database the name of each item in the store item, otherwise an error will occur.
+
 ## 4 - Try the new version
 Now everything is ready to prepare your new version, if you have any problems contact me through the Intersect forum, Discord or start an issue on Github.
 
