@@ -1,7 +1,8 @@
-# Installationguide
+# Installation guide
 
 ## 1 - Téléchargement
 Télécharger le dernier package release disponible ici : https://github.com/Thomasfds/intersect-cms-unleashed/releases/tag/2.0.0
+**Le fichier 2.0.0.zip**
 
 ## 2 - Installation
 Upload l'ensemble des fichiers contenu dans le zip que tu as télécharger plus haut.
@@ -42,3 +43,6 @@ Rendez-vous dans le gestionnaire de fichier, dans le dossier contenant le CMS, a
 ## TIPS 2 : Rôle Admin
 
 La façon pour accéder à l'administration à changer dorénavant il faut que dans la table cms_users, au champ "roles" vous modifier les **[]** en  **["ROLE_ADMIN"]**.
+
+## TIPS 3 : Bug fix patchs
+Télécharger après l'installation initial le zip "fix.zip" et unzipper le dans le dossier du projet pour remplacer les fichiers rapidements, vider le cache et votre installation aura les dernières mises à jours de la v2.0
