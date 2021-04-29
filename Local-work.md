@@ -11,7 +11,17 @@ Import the installation.sql into your database.
 Open a command prompt and type the command composer install
 Wait and when it's finished, go to your project url and work with this!
 
-# 3 Bugs and more
+# 3 Deployment
+
+Follow => https://symfony.com/doc/current/deployment.html#b-configure-your-environment-variables
+First cli command.
+
+composer dump-env prod and  composer install --no-dev --optimize-autoloader
+
+Now you can upload your site
+
+
+# 4 Bugs and more
 I would not provide any support in case of changing the project sources for basic systems.
 
 If you create a new system no support will also be done.
