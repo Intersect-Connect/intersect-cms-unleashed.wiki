@@ -17,7 +17,7 @@ par les bonnes en respectant le format suivant :
 
 `mysql://username:password@127.0.0.1:3306/database_name?serverVersion=5.7`
 
-Une fois les données, sauvegarder, rendez-vous dans votre gestionnaire de bases de données MYSQL (PhpMyAdmin dans 99% des cas), sélectionnez votre base de données (qui a été sauvegardé lors de l'étape 1), cliquer sur importer, chercher l'upgrade.sql dans le fichier du package que vous avez téléchargé plus haut, et valider l'import.
+Une fois les données, sauvegarder, rendez-vous dans votre gestionnaire de bases de données MYSQL (PhpMyAdmin dans 99% des cas), sélectionnez votre base de données (qui a été sauvegardé lors de l'étape 1), cliquer sur importer, chercher installation.sql dans le fichier du package que vous avez téléchargé plus haut, et valider l'import.
 
 Si aucune erreur s'affiche sur votre écran, rendez-vous dans le gestionnaire de fichier et videz le cache (voir tips 1).
 
