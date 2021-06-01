@@ -9,6 +9,11 @@ Mettre à jour votre CMS n'a jamais été aussi simple, suivez les étapes suiva
 5. Supprimer le dossier var/cache des dossiers de votre site.
 6. Profitez de la nouvelle version !
 
+**Note importante** : 
+
+1. Si vous avez modifier certains fichiers de votre CMS, regardez si celui-ci n'a pas été modifier lors de la mise à jour.
+2. **Faites une sauvegarde de votre base de donnée et de l'ensemble de vos fichiers du site avant**.
+
 # English version
 
 
@@ -20,3 +25,8 @@ Updating your CMS has never been easier, just follow these steps:
 4. Go to phpmyadmin, select your database, import the update.sql file
 5. Delete the var / cache folder from your site folders.
 6. Enjoy the new version!
+
+** Important note **:
+
+1. If you have modified some files of your CMS, see if it was not modified during the update.
+2. ** Make a backup of your database and all of your site files before **.
