@@ -14,6 +14,7 @@ Mettre à jour votre CMS n'a jamais été aussi simple, suivez les étapes suiva
 1. Si vous avez modifier certains fichiers de votre CMS, regardez si celui-ci n'a pas été modifier lors de la mise à jour.
 2. **Faites une sauvegarde de votre base de donnée et de l'ensemble de vos fichiers du site avant**.
 3. Pour les versions supérieur à la 2.0, voici [obligation pour les images](https://github.com/Thomasfds/intersect-cms-unleashed/wiki/Obligation-on-the-images)
+4. Modifier l'url de la configuration de votre dedipass par https://votresite.fr/fr/account/credits
 
 # English version
 
@@ -32,3 +33,4 @@ Updating your CMS has never been easier, just follow these steps:
 1. If you have modified some files of your CMS, see if it was not modified during the update.
 2. ** Make a backup of your database and all of your site files before **.
 3. For versions greater than 2.0, here is [obligation for images] (https://github.com/Thomasfds/intersect-cms-unleashed/wiki/Obligation-on-the-images)
+4. Change the URL of your dedipass configuration to https://votresite.fr/fr/account/credits 
