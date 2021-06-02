@@ -16,6 +16,12 @@ Mettre à jour votre CMS n'a jamais été aussi simple, suivez les étapes suiva
 3. Pour les versions supérieur à la 2.0, voici [obligation pour les images](https://github.com/Thomasfds/intersect-cms-unleashed/wiki/Obligation-on-the-images)
 4. Modifier l'url de la configuration de votre dedipass par https://votresite.fr/fr/account/credits
 
+SQL pour les pages mentions légales et autres : 
+
+```
+INSERT INTO `cms_pages` (`id`, `category`, `unique_slug`, `name`, `content`, `is_visible`) VALUES (NULL, 'legal', 'legal-notice', 'Legal Notice', '<p>your text</p>', '1'), (NULL, 'legal', 'terms-and-conditions', 'Terms and conditions', '<p>your text<p>', '1'), (NULL, 'legal', 'confidentiality', 'Confidentiality', '<p>your text<p>', '1');
+```
+
 # English version
 
 
@@ -34,3 +40,9 @@ Updating your CMS has never been easier, just follow these steps:
 2. ** Make a backup of your database and all of your site files before **.
 3. For versions greater than 2.0, here is [obligation for images] (https://github.com/Thomasfds/intersect-cms-unleashed/wiki/Obligation-on-the-images)
 4. Change the URL of your dedipass configuration to https://yourwebsite.com/en/account/credits 
+
+SQL for legals pages and more : 
+
+```
+INSERT INTO `cms_pages` (`id`, `category`, `unique_slug`, `name`, `content`, `is_visible`) VALUES (NULL, 'legal', 'legal-notice', 'Legal Notice', '<p>your text</p>', '1'), (NULL, 'legal', 'terms-and-conditions', 'Terms and conditions', '<p>your text<p>', '1'), (NULL, 'legal', 'confidentiality', 'Confidentiality', '<p>your text<p>', '1');
+```
