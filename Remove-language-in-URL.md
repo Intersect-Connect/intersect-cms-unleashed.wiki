@@ -7,8 +7,10 @@ Pour retirer ce système vous pouvez suivre ces instructions :
 1. Aller dans le fichier config/routes/annotations.yaml
 2. Supprimer les lignes 4, 5 et 6
 3. Les urls devraient passer de https://votresite.fr/fr/ à https://votresite.fr/
-4. **Pensez à modifier l'url dans votre configuration dedipass**
-5. Profiter de votre site.
+4. Aller dans config/route.yaml
+5. Ajouter à chaque début de ligne #
+6. **Pensez à modifier l'url dans votre configuration dedipass**
+7. Profiter de votre site.
 
 # English Version
 
@@ -18,6 +20,8 @@ To remove this system you can follow these instructions:
 
 1. Go to the config / routes / annotations.yaml file
 2. Delete lines 4, 5 and 6
-3. The urls should go from https://yoursite.com/en/ to https://yoursite.com/
-4. ** Remember to modify the url in your dedipass configuration **
-5. Enjoy your site. 
+3. The urls should go from https://votresite.fr/fr/ to https://votresite.fr/
+4. Go to config / route.yaml
+5. Add to each beginning of line #
+6. ** Remember to modify the url in your dedipass configuration **
+7. Enjoy your site. 
