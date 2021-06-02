@@ -33,4 +33,4 @@ Updating your CMS has never been easier, just follow these steps:
 1. If you have modified some files of your CMS, see if it was not modified during the update.
 2. ** Make a backup of your database and all of your site files before **.
 3. For versions greater than 2.0, here is [obligation for images] (https://github.com/Thomasfds/intersect-cms-unleashed/wiki/Obligation-on-the-images)
-4. Change the URL of your dedipass configuration to https://votresite.fr/fr/account/credits 
+4. Change the URL of your dedipass configuration to https://yourwebsite.com/en/account/credits 
