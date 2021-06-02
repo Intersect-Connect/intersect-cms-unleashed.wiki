@@ -19,7 +19,7 @@ Mettre à jour votre CMS n'a jamais été aussi simple, suivez les étapes suiva
 SQL pour les pages mentions légales et autres : 
 
 ```
-INSERT INTO `cms_pages` (`id`, `category`, `unique_slug`, `name`, `content`, `is_visible`) VALUES (NULL, 'legal', 'legal-notice', 'Legal Notice', '<p>your text</p>', '1'), (NULL, 'legal', 'terms-and-conditions', 'Terms and conditions', '<p>your text<p>', '1'), (NULL, 'legal', 'confidentiality', 'Confidentiality', '<p>your text<p>', '1');
+INSERT INTO `cms_pages` (`id`, `category`, `unique_slug`, `name`, `content`, `is_visible`) VALUES (NULL, 'Legal', 'legal-notice', 'Legal Notice', '<p>your text</p>', '1'), (NULL, 'Legal', 'terms-and-conditions', 'Terms and conditions', '<p>your text<p>', '1'), (NULL, 'Legal', 'confidentiality', 'Confidentiality', '<p>your text<p>', '1');
 ```
 
 # English version
@@ -44,5 +44,5 @@ Updating your CMS has never been easier, just follow these steps:
 SQL for legals pages and more : 
 
 ```
-INSERT INTO `cms_pages` (`id`, `category`, `unique_slug`, `name`, `content`, `is_visible`) VALUES (NULL, 'legal', 'legal-notice', 'Legal Notice', '<p>your text</p>', '1'), (NULL, 'legal', 'terms-and-conditions', 'Terms and conditions', '<p>your text<p>', '1'), (NULL, 'legal', 'confidentiality', 'Confidentiality', '<p>your text<p>', '1');
+INSERT INTO `cms_pages` (`id`, `category`, `unique_slug`, `name`, `content`, `is_visible`) VALUES (NULL, 'Legal', 'legal-notice', 'Legal Notice', '<p>your text</p>', '1'), (NULL, 'Legal', 'terms-and-conditions', 'Terms and conditions', '<p>your text<p>', '1'), (NULL, 'Legal', 'confidentiality', 'Confidentiality', '<p>your text<p>', '1');
 ```
