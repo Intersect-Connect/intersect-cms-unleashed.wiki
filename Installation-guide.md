@@ -25,7 +25,7 @@ To access the administration area follow these instructions :
 3. At your account line, double click on column roles and replace `[]` by `["ROLE_ADMIN"]`
 4. The site normally disconnected you. Reconnect and you will be able to access the administration area
 
-# 4.Ressources
+# 4. Ressources
 
 Intersect CMS allows you to customize the look of your site quite easily, such as images or if you are familiar with html / css colors etc.
 
