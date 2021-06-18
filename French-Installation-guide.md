@@ -1,8 +1,13 @@
 # Installation guide
 
 ## 1 - Téléchargement
-Télécharger le dernier package release disponible ici : https://github.com/Thomasfds/intersect-cms-unleashed/releases/tag/2.0.0
-**Le fichier 2.0.0.zip**
+Télécharger le dernier package release disponible ici : 
+https://github.com/Thomasfds/intersect-cms-unleashed/releases/tag/2.1
+
+Télécharger uniquement le fichier : **installation.zip** si vous souhaitez faire une première installation.
+
+Pour mettre à jour suivez les instructions de mise à jour :
+https://github.com/Thomasfds/intersect-cms-unleashed/wiki/Update-guide-for-2.x-&-more
 
 ## 2 - Installation
 Upload l'ensemble des fichiers contenu dans le zip que tu as télécharger plus haut.
