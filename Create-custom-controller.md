@@ -18,7 +18,7 @@ Copy paste the following code
 ```php
 <?php
 
-namespace App\Controller;
+namespace App\Controller\Plugins;
 
 use App\Settings\Api;
 use App\Settings\CmsSettings;
