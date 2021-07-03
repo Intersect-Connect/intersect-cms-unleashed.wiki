@@ -16,6 +16,13 @@ Download only **installation.zip** file.
 7. Select your database
 8. Click on **import**, select the **installation.sql** file and valid
 9. If step 8 is a success, without any errors go to your website url and all works !
+10. Go to cms_settings
+11. Double click on default value column at api_password line
+12. Enter here account password with api grant **in SHA256**. You can use [this tool](https://emn178.github.io/online-tools/sha256.html)
+13. Double click on default value column  at api_server line and replace http://yourserver:yourport by your data.
+14. Double click on default value column at api_username line
+15. Enter your username of account with api grant
+16. Your CMS is ready.
 
 # 3. Administration access
 To access the administration area follow these instructions : 
