@@ -1,7 +1,7 @@
 # 1. Download last version
 
 Last vers is downlable here :
-https://github.com/Thomasfds/intersect-cms-unleashed/releases/tag/2.1
+https://github.com/Thomasfds/intersect-cms-unleashed/releases/tag/2.2
 
 Download only **installation.zip** file.
 
