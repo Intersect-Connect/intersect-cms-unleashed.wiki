@@ -26,3 +26,9 @@ Everything will now be dynamically generated without having to go through the ed
 ### Important
 
 _**The speed of downloads and the reliability of all updates depends on your web or vps server.**_
+
+If you have created a github repository for your cms add this line in your .gitignore
+
+```
+/public/updater/
+```
