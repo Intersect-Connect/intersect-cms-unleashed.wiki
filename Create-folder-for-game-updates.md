@@ -1,3 +1,5 @@
+# Create folder for game updates
+
 ## Introduction
 
 Intersect has an easy-to-use automatic update system to keep your game up-to-date fast and constantly.
