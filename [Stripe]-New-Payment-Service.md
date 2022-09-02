@@ -34,3 +34,7 @@ In the "getPoint()" method, add, modify the set of formulas you want to display 
 Go to your profile, click on reload my points, then select the desired formula, enter your first and last name, the test card number: 4242 4242 4242 4242, continue to write 42424242 until all are filled in, then, click on validate the payment, once validated, return to see on your dashboard if the payment has been taken into account, if, yes, congratulations is ready.
 
 You can switch to production, copy paste your private and public production keys and receive your first payments.
+
+## Don't forget
+
+**The pre-release branch is mainly for developers, don't forget to do a composer require stripe/stripe-php / composer install before launching your application.**
